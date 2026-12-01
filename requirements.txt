@@ -114,3 +114,6 @@ webcolors==25.10.0
 webencodings==0.6.1
 websocket-client==1.9.2
 widgetsnbextension==4.0.16
+iniconfig==2.3.1
+pluggy==1.7.0
+pytest==9.2.0
